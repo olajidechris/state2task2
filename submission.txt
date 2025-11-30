@@ -1,0 +1,26 @@
+Title: HelpConnect: An Autonomous Agent for Crisis Resource Coordination
+
+Subtitle: Dynamically matching resources to needs in real-time.
+
+Submission Track: Agents for Good
+
+Project Description:
+
+HelpConnect is an autonomous agent designed to assist disaster relief organizations in the critical hours and days following a crisis. The agent acts as a central coordinator, dynamically matching available resources—such as supplies, volunteers, and equipment—with the immediate needs of those affected by the disaster.
+
+**Problem:**
+In the chaotic aftermath of a disaster, there is often a significant gap between the resources available and the people who need them most. Relief organizations struggle to gather accurate, real-time information about the needs of the affected population and to efficiently allocate the resources they have at their disposal.
+
+**Solution:**
+HelpConnect addresses this challenge by providing a multi-agent system that can be accessed via WhatsApp, a platform that is widely used and often remains functional even when other communication channels are down.
+
+The system consists of three main agents:
+1.  **Victim Agent:** Interacts with individuals in need via WhatsApp, collecting structured data about their requirements (e.g., food, water, medical supplies).
+2.  **Resource Agent:** Manages an inventory of available resources, which can be updated by relief organizations and volunteers through a simple API.
+3.  **Matching Agent:** Uses a matching algorithm to connect the needs collected by the Victim Agent with the resources managed by the Resource Agent.
+
+**Architecture:**
+HelpConnect is built in Python and uses a Flask-based API to handle incoming requests. The multi-agent system is designed to be scalable and extensible, allowing for the addition of new agents and functionalities as needed. The use of a WhatsApp client (currently simulated) ensures that the system is accessible to a wide range of users, even in low-bandwidth environments.
+
+**Value:**
+By automating the process of resource matching, HelpConnect can significantly reduce the time it takes to get help to those who need it most. This can have a direct impact on the well-being and safety of individuals and communities affected by disasters. The agent also provides relief organizations with a clear, real-time picture of the situation on the ground, enabling them to make more informed decisions about resource allocation.
